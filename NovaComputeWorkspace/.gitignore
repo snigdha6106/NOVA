@@ -1,0 +1,10 @@
+build/
+.cache/
+.idea/
+.vscode/
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
